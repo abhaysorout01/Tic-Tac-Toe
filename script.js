@@ -11,6 +11,7 @@ function playerclick(idx) {
     if (!isActive || cells[idx].innerHTML !== "") return;
 
     cells[idx].innerHTML = player;
+    cells[idx].style.color = player === "O" ? "#00e5ff" : "#ff4d8d";
     count++;
 
     checkWinner();
