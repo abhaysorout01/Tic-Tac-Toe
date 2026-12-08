@@ -9,10 +9,12 @@
 </head>
 
 <body>
-    <center>
-        <h1>Tic Tac Toe</h1><br><br>
+    <div class="game-container">
+        <h1>TIC <span>TAC</span> TOE</h1>
+        <p class="subtitle">Challenge Your Mind!</p>
+
         <div id="main">
-            <div  class="cell" onclick="playerclick(0)"></div>
+            <div class="cell" onclick="playerclick(0)"></div>
             <div class="cell" onclick="playerclick(1)"></div>
             <div class="cell" onclick="playerclick(2)"></div>
             <div class="cell" onclick="playerclick(3)"></div>
@@ -23,10 +25,11 @@
             <div class="cell" onclick="playerclick(8)"></div>
         </div>
 
-        <br><br>
-        <button id="restart" onclick="restart()">Restart</button>
         <h2 id="Turn">O's Turn</h2>
-    </center>
+
+        <button id="restart" onclick="restart()">↻ Restart Game</button>
+    </div>
+
     <script src="script.js"></script>
 </body>
 
